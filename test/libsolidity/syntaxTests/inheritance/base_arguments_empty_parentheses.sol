@@ -3,4 +3,5 @@ contract Base {
 }
 contract Derived is Base(2) { }
 contract Derived2 is Base(), Derived() { }
-contract Derived3 is Base, Derived {}
+// ----
+// Warning: Wrong argument count for constructor call: 0 arguments given but expected 1.
