@@ -1,6 +1,6 @@
 contract C {
     uint[] x;
-    function() { 
+    function() public { 
         uint[] storage y = x;
         assembly {
             pop(y)
@@ -8,4 +8,4 @@ contract C {
     }
 }
 // ----
-// TypeError: (110-111): You have to use the _slot or _offset suffix to access storage reference variables.
+// TypeError: (117-118): You have to use the _slot or _offset suffix to access storage reference variables.
