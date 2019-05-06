@@ -10,3 +10,4 @@ contract C
 		assert(y == 4);
 	}
 }
+// ----
