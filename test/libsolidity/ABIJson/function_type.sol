@@ -9,6 +9,7 @@ contract test {
 //     "inputs":
 //     [
 //       {
+//         "internalType": "function (uint256) external returns (uint256)",
 //         "name": "x",
 //         "type": "function"
 //       }
