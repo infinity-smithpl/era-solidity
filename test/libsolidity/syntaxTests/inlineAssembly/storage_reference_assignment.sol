@@ -9,5 +9,4 @@ contract C {
     }
 }
 // ----
-// TypeError: (114-120): Storage variables cannot be assigned to.
-// TypeError: (138-146): Storage variables cannot be assigned to.
+// TypeError: (138-146): Only _slot can be assigned to.
