@@ -11,12 +11,12 @@
  "settings": {
   "viaIR": true,
   "optimizer": {
-   "enabled": true
+   "enabled": false
   },
   "outputSelection": {
    "*": {
     "*": [
-     "evm.bytecode.ethdebug", "irOptimized"
+     "evm.bytecode.ethdebug", "ir"
     ]
    }
   }
